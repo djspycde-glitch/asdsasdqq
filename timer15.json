@@ -1,0 +1,1037 @@
+{
+  "handlers": [
+    {
+      "type": "event",
+      "position": 0,
+      "operations": [
+        {
+          "action": "start_process",
+          "values": [
+            {
+              "name": "process_name",
+              "value": {
+                "type": "text",
+                "text": "game::timer",
+                "parsing": "plain"
+              }
+            }
+          ]
+        }
+      ],
+      "event": "player_join"
+    },
+    {
+      "type": "process",
+      "position": 1,
+      "operations": [
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>15</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>14</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>13</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>12</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>11</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>10</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>9</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>8</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>7</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<gold><bold>6</bold></gold>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<red><bold>5</bold></red>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<red><bold>4</bold></red>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<red><bold>3</bold></red>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<red><bold>2</bold></red>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 20
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<yellow>Осталось секунд</yellow>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<red><bold>1</bold></red>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        },
+        {
+          "action": "control_wait",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "number",
+                "number": 1
+              }
+            },
+            {
+              "name": "time_unit",
+              "value": {
+                "type": "enum",
+                "enum": "SECONDS"
+              }
+            }
+          ]
+        },
+        {
+          "action": "player_send_title",
+          "values": [
+            {
+              "name": "fade_in",
+              "value": {
+                "type": "number",
+                "number": 0
+              }
+            },
+            {
+              "name": "fade_out",
+              "value": {
+                "type": "number",
+                "number": 10
+              }
+            },
+            {
+              "name": "stay",
+              "value": {
+                "type": "number",
+                "number": 40
+              }
+            },
+            {
+              "name": "subtitle",
+              "value": {
+                "type": "text",
+                "text": "<gray>Таймер завершён</gray>",
+                "parsing": "minimessage"
+              }
+            },
+            {
+              "name": "title",
+              "value": {
+                "type": "text",
+                "text": "<green><bold>ВРЕМЯ ВЫШЛО!</bold></green>",
+                "parsing": "minimessage"
+              }
+            }
+          ],
+          "selection": {
+            "type": "all_players"
+          }
+        }
+      ],
+      "values": [],
+      "name": "game::timer"
+    }
+  ]
+}
