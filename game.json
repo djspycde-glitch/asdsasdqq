@@ -1,0 +1,90 @@
+{
+  "handlers": [
+    {
+      "type": "event",
+      "position": 0,
+      "operations": [
+        {
+          "action": "controller_measure_time",
+          "values": [
+            {
+              "name": "duration",
+              "value": {
+                "type": "enum",
+                "enum": "MICROSECONDS"
+              }
+            },
+            {
+              "name": "variable",
+              "value": {
+                "type": "variable",
+                "variable": "t",
+                "scope": "line"
+              }
+            }
+          ],
+          "operations": [
+            {
+              "action": "set_variable_value",
+              "values": [
+                {
+                  "name": "value",
+                  "value": {
+                    "type": "game_value",
+                    "game_value": "name",
+                    "selection": "{\"type\":\"current\"}"
+                  }
+                },
+                {
+                  "name": "variable",
+                  "value": {
+                    "type": "variable",
+                    "variable": "name",
+                    "scope": "line"
+                  }
+                }
+              ]
+            },
+            {
+              "action": "player_send_message",
+              "values": [
+                {
+                  "name": "messages",
+                  "value": {
+                    "type": "text",
+                    "text": "Привет, %var_line(name)! Модуль загрузился.",
+                    "parsing": "legacy"
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "action": "player_send_message",
+          "values": [
+            {
+              "name": "messages",
+              "value": {
+                "type": "array",
+                "values": [
+                  {
+                    "type": "text",
+                    "text": "PlayerJoin running time:",
+                    "parsing": "plain"
+                  },
+                  {
+                    "type": "variable",
+                    "variable": "t",
+                    "scope": "line"
+                  }
+                ]
+              }
+            }
+          ]
+        }
+      ],
+      "event": "player_join"
+    }
+  ]
+}
